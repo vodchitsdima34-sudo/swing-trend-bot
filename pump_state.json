@@ -1,5 +1,30 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "BLUR-USDT-SWAP": {
+      "instId": "BLUR-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.004031,
+      "activeStop": 0.004245718065587069,
+      "extreme": 0.004031,
+      "entryTs": 1796000400000
+    },
+    "COAI-USDT-SWAP": {
+      "instId": "COAI-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.1817,
+      "activeStop": 0.17744502656318806,
+      "extreme": 0.1817,
+      "entryTs": 1796000400000
+    },
+    "SNXX-USDT-SWAP": {
+      "instId": "SNXX-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 2.183,
+      "activeStop": 2.126383830058897,
+      "extreme": 2.183,
+      "entryTs": 1796000400000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
