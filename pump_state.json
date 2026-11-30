@@ -1,28 +1,12 @@
 {
   "open_positions": {
-    "BLUR-USDT-SWAP": {
-      "instId": "BLUR-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.004031,
-      "activeStop": 0.004245718065587069,
-      "extreme": 0.004031,
-      "entryTs": 1796000400000
-    },
-    "COAI-USDT-SWAP": {
-      "instId": "COAI-USDT-SWAP",
+    "WLFI-USDT-SWAP": {
+      "instId": "WLFI-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.1817,
-      "activeStop": 0.17744502656318806,
-      "extreme": 0.1817,
-      "entryTs": 1796000400000
-    },
-    "SNXX-USDT-SWAP": {
-      "instId": "SNXX-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 2.183,
-      "activeStop": 2.126383830058897,
-      "extreme": 2.183,
-      "entryTs": 1796000400000
+      "entryPrice": 0.01404,
+      "activeStop": 0.013479304549189703,
+      "extreme": 0.01404,
+      "entryTs": 1796032800000
     }
   },
   "cooldown_until": {
@@ -34,7 +18,7 @@
     "BICO-USDT-SWAP": 1787767217375,
     "BIO-USDT-SWAP": 1787168408129,
     "ZBT-USDT-SWAP": 1785977899742,
-    "SNXX-USDT-SWAP": 1790107613817,
+    "SNXX-USDT-SWAP": 1796041042382,
     "SUSHI-USDT-SWAP": 1788651045120,
     "PIEVERSE-USDT-SWAP": 1795442780886,
     "RESOLV-USDT-SWAP": 1790898911904,
@@ -165,7 +149,7 @@
     "CASHCAT-USDT-SWAP": 1794697635648,
     "INIT-USDT-SWAP": 1794286288151,
     "KAT-USDT-SWAP": 1789115133860,
-    "BLUR-USDT-SWAP": 1792081175678,
+    "BLUR-USDT-SWAP": 1796041040658,
     "FLOCK-USDT-SWAP": 1789248091122,
     "ARB-USDT-SWAP": 1789727401081,
     "XRP-USDT-SWAP": 1789526370345,
@@ -217,6 +201,7 @@
     "PROS-USDT-SWAP": 1794997365150,
     "PIPPIN-USDT-SWAP": 1795030002115,
     "SSV-USDT-SWAP": 1795827545575,
-    "AT-USDT-SWAP": 1795827546509
+    "AT-USDT-SWAP": 1795827546509,
+    "COAI-USDT-SWAP": 1796041041528
   }
 }
