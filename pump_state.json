@@ -1,5 +1,22 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "VANA-USDT-SWAP": {
+      "instId": "VANA-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.7848,
+      "activeStop": 0.7439737304227709,
+      "extreme": 0.7848,
+      "entryTs": 1796125500000
+    },
+    "H-USDT-SWAP": {
+      "instId": "H-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.00675,
+      "activeStop": 0.006928485885895255,
+      "extreme": 0.00675,
+      "entryTs": 1796125500000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
