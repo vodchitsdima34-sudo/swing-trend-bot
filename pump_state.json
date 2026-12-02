@@ -1,20 +1,20 @@
 {
   "open_positions": {
-    "VANA-USDT-SWAP": {
-      "instId": "VANA-USDT-SWAP",
+    "MEME-USDT-SWAP": {
+      "instId": "MEME-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.7848,
-      "activeStop": 0.7439737304227709,
-      "extreme": 0.7848,
-      "entryTs": 1796125500000
+      "entryPrice": 0.0004773,
+      "activeStop": 0.0004398535482776409,
+      "extreme": 0.0004773,
+      "entryTs": 1796207400000
     },
-    "H-USDT-SWAP": {
-      "instId": "H-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.00675,
-      "activeStop": 0.006928485885895255,
-      "extreme": 0.00675,
-      "entryTs": 1796125500000
+    "BTW-USDT-SWAP": {
+      "instId": "BTW-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 2.3767,
+      "activeStop": 2.2664536528283934,
+      "extreme": 2.3767,
+      "entryTs": 1796207400000
     }
   },
   "cooldown_until": {
@@ -36,7 +36,7 @@
     "SLX-USDT-SWAP": 1795618646281,
     "MMT-USDT-SWAP": 1795132261800,
     "HMSTR-USDT-SWAP": 1795556564552,
-    "H-USDT-SWAP": 1787758440201,
+    "H-USDT-SWAP": 1796216233366,
     "UB-USDT-SWAP": 1786270066137,
     "ARX-USDT-SWAP": 1795986017375,
     "BEAT-USDT-SWAP": 1794682471018,
@@ -210,6 +210,7 @@
     "PIPPIN-USDT-SWAP": 1795030002115,
     "SSV-USDT-SWAP": 1795827545575,
     "AT-USDT-SWAP": 1795827546509,
-    "COAI-USDT-SWAP": 1796041041528
+    "COAI-USDT-SWAP": 1796041041528,
+    "VANA-USDT-SWAP": 1796216232475
   }
 }
