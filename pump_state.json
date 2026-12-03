@@ -1,22 +1,5 @@
 {
-  "open_positions": {
-    "MEME-USDT-SWAP": {
-      "instId": "MEME-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.0004773,
-      "activeStop": 0.0004398535482776409,
-      "extreme": 0.0004773,
-      "entryTs": 1796207400000
-    },
-    "BTW-USDT-SWAP": {
-      "instId": "BTW-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 2.3767,
-      "activeStop": 2.2664536528283934,
-      "extreme": 2.3767,
-      "entryTs": 1796207400000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -144,7 +127,7 @@
     "FIL-USDT-SWAP": 1788311001779,
     "KITE-USDT-SWAP": 1788353051741,
     "DGAI-USDT-SWAP": 1793821714097,
-    "MEME-USDT-SWAP": 1788467935488,
+    "MEME-USDT-SWAP": 1796310702365,
     "DOGE-USDT-SWAP": 1788477663084,
     "ENJ-USDT-SWAP": 1788574701847,
     "DOOD-USDT-SWAP": 1792531727660,
@@ -191,7 +174,7 @@
     "XDP-USDT-SWAP": 1791732172521,
     "PYTH-USDT-SWAP": 1792096198218,
     "TRUTH-USDT-SWAP": 1793734451849,
-    "BTW-USDT-SWAP": 1795827544659,
+    "BTW-USDT-SWAP": 1796310703152,
     "AXIS-USDT-SWAP": 1792823773393,
     "DNA-USDT-SWAP": 1792876529939,
     "ORDER-USDT-SWAP": 1792855200529,
