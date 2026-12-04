@@ -1,12 +1,20 @@
 {
   "open_positions": {
-    "BTW-USDT-SWAP": {
-      "instId": "BTW-USDT-SWAP",
+    "TRIA-USDT-SWAP": {
+      "instId": "TRIA-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.00175,
+      "activeStop": 0.00188451004493724,
+      "extreme": 0.00175,
+      "entryTs": 1796427000000
+    },
+    "ALGO-USDT-SWAP": {
+      "instId": "ALGO-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 2.7307,
-      "activeStop": 2.622641675525786,
-      "extreme": 2.7307,
-      "entryTs": 1796402700000
+      "entryPrice": 0.10233,
+      "activeStop": 0.09752568685495412,
+      "extreme": 0.10233,
+      "entryTs": 1796427000000
     }
   },
   "cooldown_until": {
@@ -183,7 +191,7 @@
     "XDP-USDT-SWAP": 1791732172521,
     "PYTH-USDT-SWAP": 1792096198218,
     "TRUTH-USDT-SWAP": 1793734451849,
-    "BTW-USDT-SWAP": 1796310703152,
+    "BTW-USDT-SWAP": 1796435832707,
     "AXIS-USDT-SWAP": 1792823773393,
     "DNA-USDT-SWAP": 1792876529939,
     "ORDER-USDT-SWAP": 1792855200529,
