@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "BTW-USDT-SWAP": {
+      "instId": "BTW-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 2.7307,
+      "activeStop": 2.622641675525786,
+      "extreme": 2.7307,
+      "entryTs": 1796402700000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
