@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "TRIA-USDT-SWAP": {
-      "instId": "TRIA-USDT-SWAP",
+    "JCT-USDT-SWAP": {
+      "instId": "JCT-USDT-SWAP",
       "direction": "short",
-      "entryPrice": 0.00175,
-      "activeStop": 0.00188451004493724,
-      "extreme": 0.00175,
-      "entryTs": 1796427000000
-    },
-    "ALGO-USDT-SWAP": {
-      "instId": "ALGO-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.10233,
-      "activeStop": 0.09752568685495412,
-      "extreme": 0.10233,
-      "entryTs": 1796427000000
+      "entryPrice": 0.000742,
+      "activeStop": 0.0007967242784353492,
+      "extreme": 0.000742,
+      "entryTs": 1796452200000
     }
   },
   "cooldown_until": {
@@ -80,7 +72,7 @@
     "USELESS-USDT-SWAP": 1792393475794,
     "ETHW-USDT-SWAP": 1793204450944,
     "OPN-USDT-SWAP": 1787132728088,
-    "TRIA-USDT-SWAP": 1790238651448,
+    "TRIA-USDT-SWAP": 1796461178622,
     "SOON-USDT-SWAP": 1792964208027,
     "SIGN-USDT-SWAP": 1787148045278,
     "WLD-USDT-SWAP": 1787164233524,
@@ -211,6 +203,7 @@
     "SSV-USDT-SWAP": 1795827545575,
     "AT-USDT-SWAP": 1795827546509,
     "COAI-USDT-SWAP": 1796041041528,
-    "VANA-USDT-SWAP": 1796216232475
+    "VANA-USDT-SWAP": 1796216232475,
+    "ALGO-USDT-SWAP": 1796461179435
   }
 }
