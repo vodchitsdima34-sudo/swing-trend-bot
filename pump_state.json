@@ -1,12 +1,20 @@
 {
   "open_positions": {
-    "MERL-USDT-SWAP": {
-      "instId": "MERL-USDT-SWAP",
+    "ACT-USDT-SWAP": {
+      "instId": "ACT-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.02665,
-      "activeStop": 0.028519650145067153,
-      "extreme": 0.02971,
-      "entryTs": 1796486400000
+      "entryPrice": 0.01029,
+      "activeStop": 0.010000191940341414,
+      "extreme": 0.01029,
+      "entryTs": 1796526900000
+    },
+    "AZTEC-USDT-SWAP": {
+      "instId": "AZTEC-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.006945,
+      "activeStop": 0.00675871080871566,
+      "extreme": 0.006945,
+      "entryTs": 1796526900000
     }
   },
   "cooldown_until": {
@@ -61,7 +69,7 @@
     "APR-USDT-SWAP": 1793279186335,
     "AEON-USDT-SWAP": 1787466147302,
     "WAL-USDT-SWAP": 1786800457962,
-    "MERL-USDT-SWAP": 1793930566870,
+    "MERL-USDT-SWAP": 1796535171668,
     "HUMA-USDT-SWAP": 1795132261028,
     "BOME-USDT-SWAP": 1788467937322,
     "DYDX-USDT-SWAP": 1786927869396,
