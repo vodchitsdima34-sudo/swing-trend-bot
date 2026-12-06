@@ -1,22 +1,5 @@
 {
-  "open_positions": {
-    "ACT-USDT-SWAP": {
-      "instId": "ACT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.01029,
-      "activeStop": 0.010000191940341414,
-      "extreme": 0.01029,
-      "entryTs": 1796526900000
-    },
-    "AZTEC-USDT-SWAP": {
-      "instId": "AZTEC-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.006945,
-      "activeStop": 0.00675871080871566,
-      "extreme": 0.006945,
-      "entryTs": 1796526900000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -42,7 +25,7 @@
     "BEAT-USDT-SWAP": 1794682471018,
     "CAP-USDT-SWAP": 1793179632058,
     "MAGIC-USDT-SWAP": 1786216294326,
-    "ACT-USDT-SWAP": 1786341263787,
+    "ACT-USDT-SWAP": 1796567937539,
     "LIGHT-USDT-SWAP": 1787958411209,
     "PARTI-USDT-SWAP": 1793318142769,
     "SHELL-USDT-SWAP": 1794619995560,
@@ -179,7 +162,7 @@
     "IMX-USDT-SWAP": 1790566759543,
     "GRASS-USDT-SWAP": 1792008058302,
     "W-USDT-SWAP": 1790498203653,
-    "AZTEC-USDT-SWAP": 1790547049373,
+    "AZTEC-USDT-SWAP": 1796567938334,
     "GRT-USDT-SWAP": 1790557423183,
     "SYRUP-USDT-SWAP": 1790674023954,
     "MEGA-USDT-SWAP": 1794711777087,
