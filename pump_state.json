@@ -1,28 +1,12 @@
 {
   "open_positions": {
-    "MUBARAK-USDT-SWAP": {
-      "instId": "MUBARAK-USDT-SWAP",
+    "PIEVERSE-USDT-SWAP": {
+      "instId": "PIEVERSE-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.027116,
-      "activeStop": 0.02639318543548436,
-      "extreme": 0.027116,
-      "entryTs": 1796608800000
-    },
-    "ZETA-USDT-SWAP": {
-      "instId": "ZETA-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.03557,
-      "activeStop": 0.03470706955519699,
-      "extreme": 0.03557,
-      "entryTs": 1796608800000
-    },
-    "CASHCAT-USDT-SWAP": {
-      "instId": "CASHCAT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.0506,
-      "activeStop": 0.049387588346558334,
-      "extreme": 0.0506,
-      "entryTs": 1796608800000
+      "entryPrice": 4.7464,
+      "activeStop": 4.569694870922759,
+      "extreme": 4.7464,
+      "entryTs": 1796643000000
     }
   },
   "cooldown_until": {
@@ -92,7 +76,7 @@
     "SOON-USDT-SWAP": 1792964208027,
     "SIGN-USDT-SWAP": 1787148045278,
     "WLD-USDT-SWAP": 1787164233524,
-    "MUBARAK-USDT-SWAP": 1791145392493,
+    "MUBARAK-USDT-SWAP": 1796651695028,
     "ZAMA-USDT-SWAP": 1787396353975,
     "HYPE-USDT-SWAP": 1793318141949,
     "LINK-USDT-SWAP": 1788742398834,
@@ -162,7 +146,7 @@
     "RAY-USDT-SWAP": 1789744013645,
     "IOST-USDT-SWAP": 1789560668805,
     "PONS-USDT-SWAP": 1791461975205,
-    "CASHCAT-USDT-SWAP": 1794697635648,
+    "CASHCAT-USDT-SWAP": 1796651696755,
     "INIT-USDT-SWAP": 1794286288151,
     "KAT-USDT-SWAP": 1789115133860,
     "BLUR-USDT-SWAP": 1796041040658,
@@ -221,6 +205,7 @@
     "COAI-USDT-SWAP": 1796041041528,
     "VANA-USDT-SWAP": 1796216232475,
     "ALGO-USDT-SWAP": 1796461179435,
-    "JCT-USDT-SWAP": 1796494593885
+    "JCT-USDT-SWAP": 1796494593885,
+    "ZETA-USDT-SWAP": 1796651695912
   }
 }
