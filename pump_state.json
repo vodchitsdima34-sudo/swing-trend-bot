@@ -1,5 +1,30 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "MUBARAK-USDT-SWAP": {
+      "instId": "MUBARAK-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.027116,
+      "activeStop": 0.02639318543548436,
+      "extreme": 0.027116,
+      "entryTs": 1796608800000
+    },
+    "ZETA-USDT-SWAP": {
+      "instId": "ZETA-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.03557,
+      "activeStop": 0.03470706955519699,
+      "extreme": 0.03557,
+      "entryTs": 1796608800000
+    },
+    "CASHCAT-USDT-SWAP": {
+      "instId": "CASHCAT-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.0506,
+      "activeStop": 0.049387588346558334,
+      "extreme": 0.0506,
+      "entryTs": 1796608800000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
