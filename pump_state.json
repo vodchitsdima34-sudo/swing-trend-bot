@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "TRUST-USDT-SWAP": {
-      "instId": "TRUST-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.05202,
-      "activeStop": 0.050590010110638454,
-      "extreme": 0.05202,
-      "entryTs": 1796730300000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -206,6 +197,7 @@
     "VANA-USDT-SWAP": 1796216232475,
     "ALGO-USDT-SWAP": 1796461179435,
     "JCT-USDT-SWAP": 1796494593885,
-    "ZETA-USDT-SWAP": 1796651695912
+    "ZETA-USDT-SWAP": 1796651695912,
+    "TRUST-USDT-SWAP": 1796779978129
   }
 }
