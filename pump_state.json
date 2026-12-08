@@ -1,12 +1,12 @@
 {
   "open_positions": {
-    "NES-USDT-SWAP": {
-      "instId": "NES-USDT-SWAP",
+    "TRUST-USDT-SWAP": {
+      "instId": "TRUST-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.1712,
-      "activeStop": 0.16484160161103506,
-      "extreme": 0.1712,
-      "entryTs": 1796691600000
+      "entryPrice": 0.05202,
+      "activeStop": 0.050590010110638454,
+      "extreme": 0.05202,
+      "entryTs": 1796730300000
     }
   },
   "cooldown_until": {
@@ -121,7 +121,7 @@
     "VIRTUAL-USDT-SWAP": 1787599835099,
     "STRK-USDT-SWAP": 1792620559314,
     "SPK-USDT-SWAP": 1788455177138,
-    "NES-USDT-SWAP": 1789923157337,
+    "NES-USDT-SWAP": 1796738958209,
     "KORU-USDT-SWAP": 1795442780053,
     "AERO-USDT-SWAP": 1787594663240,
     "AIXBT-USDT-SWAP": 1790566760436,
