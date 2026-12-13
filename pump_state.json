@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "DATA-USDT-SWAP": {
-      "instId": "DATA-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.06823,
-      "activeStop": 0.06500894444052881,
-      "extreme": 0.06823,
-      "entryTs": 1797129900000
-    },
-    "UB-USDT-SWAP": {
-      "instId": "UB-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.07906,
-      "activeStop": 0.07710381133891746,
-      "extreme": 0.07906,
-      "entryTs": 1797129900000
+    "AEON-USDT-SWAP": {
+      "instId": "AEON-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.01218,
+      "activeStop": 0.012830032660533326,
+      "extreme": 0.01218,
+      "entryTs": 1797182100000
     }
   },
   "cooldown_until": {
@@ -37,7 +29,7 @@
     "MMT-USDT-SWAP": 1795132261800,
     "HMSTR-USDT-SWAP": 1795556564552,
     "H-USDT-SWAP": 1796216233366,
-    "UB-USDT-SWAP": 1786270066137,
+    "UB-USDT-SWAP": 1797190900398,
     "ARX-USDT-SWAP": 1795986017375,
     "BEAT-USDT-SWAP": 1794682471018,
     "CAP-USDT-SWAP": 1793179632058,
@@ -216,6 +208,7 @@
     "JCT-USDT-SWAP": 1796494593885,
     "ZETA-USDT-SWAP": 1796651695912,
     "TRUST-USDT-SWAP": 1797138488585,
-    "SAPIEN-USDT-SWAP": 1796970951074
+    "SAPIEN-USDT-SWAP": 1796970951074,
+    "DATA-USDT-SWAP": 1797190899534
   }
 }
