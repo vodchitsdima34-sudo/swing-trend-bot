@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "AEON-USDT-SWAP": {
-      "instId": "AEON-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.01218,
-      "activeStop": 0.012830032660533326,
-      "extreme": 0.01218,
-      "entryTs": 1797182100000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -59,7 +50,7 @@
     "WLFI-USDT-SWAP": 1796088690518,
     "OL-USDT-SWAP": 1796517904068,
     "APR-USDT-SWAP": 1793279186335,
-    "AEON-USDT-SWAP": 1787466147302,
+    "AEON-USDT-SWAP": 1797239529761,
     "WAL-USDT-SWAP": 1786800457962,
     "MERL-USDT-SWAP": 1796535171668,
     "HUMA-USDT-SWAP": 1795132261028,
