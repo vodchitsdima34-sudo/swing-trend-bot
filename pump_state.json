@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "SOXS-USDT-SWAP": {
+      "instId": "SOXS-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 37.56,
+      "activeStop": 38.45159109093868,
+      "extreme": 37.56,
+      "entryTs": 1797517800000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
