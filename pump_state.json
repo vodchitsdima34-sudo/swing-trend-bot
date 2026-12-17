@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "SOXS-USDT-SWAP": {
-      "instId": "SOXS-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 37.56,
-      "activeStop": 34.67129796042677,
-      "extreme": 33.55,
-      "entryTs": 1797517800000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -209,6 +200,7 @@
     "ZETA-USDT-SWAP": 1796651695912,
     "TRUST-USDT-SWAP": 1797138488585,
     "SAPIEN-USDT-SWAP": 1796970951074,
-    "DATA-USDT-SWAP": 1797190899534
+    "DATA-USDT-SWAP": 1797190899534,
+    "SOXS-USDT-SWAP": 1797555916013
   }
 }
