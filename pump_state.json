@@ -4,8 +4,8 @@
       "instId": "SOXS-USDT-SWAP",
       "direction": "short",
       "entryPrice": 37.56,
-      "activeStop": 38.45159109093868,
-      "extreme": 37.56,
+      "activeStop": 34.67129796042677,
+      "extreme": 33.55,
       "entryTs": 1797517800000
     }
   },
