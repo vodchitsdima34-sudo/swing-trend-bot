@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "RIVER-USDT-SWAP": {
+      "instId": "RIVER-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 1.3394,
+      "activeStop": 1.2948757168871403,
+      "extreme": 1.3394,
+      "entryTs": 1797645600000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
