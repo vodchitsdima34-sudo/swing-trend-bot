@@ -1,5 +1,22 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "RESOLV-USDT-SWAP": {
+      "instId": "RESOLV-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.01308,
+      "activeStop": 0.012307140018446018,
+      "extreme": 0.01308,
+      "entryTs": 1797741000000
+    },
+    "APR-USDT-SWAP": {
+      "instId": "APR-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.0223,
+      "activeStop": 0.021614693862174097,
+      "extreme": 0.0223,
+      "entryTs": 1797741000000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
