@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "RESOLV-USDT-SWAP": {
-      "instId": "RESOLV-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.01308,
-      "activeStop": 0.012307140018446018,
-      "extreme": 0.01308,
-      "entryTs": 1797741000000
-    },
-    "APR-USDT-SWAP": {
-      "instId": "APR-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.0223,
-      "activeStop": 0.021614693862174097,
-      "extreme": 0.0223,
-      "entryTs": 1797741000000
+    "AKE-USDT-SWAP": {
+      "instId": "AKE-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.0004556,
+      "activeStop": 0.0004721866639471429,
+      "extreme": 0.0004556,
+      "entryTs": 1797761700000
     }
   },
   "cooldown_until": {
@@ -29,7 +21,7 @@
     "SNXX-USDT-SWAP": 1797643606571,
     "SUSHI-USDT-SWAP": 1788651045120,
     "PIEVERSE-USDT-SWAP": 1796700146761,
-    "RESOLV-USDT-SWAP": 1790898911904,
+    "RESOLV-USDT-SWAP": 1797770589155,
     "ZKP-USDT-SWAP": 1788165723806,
     "KGEN-USDT-SWAP": 1787234641878,
     "SPCX-USDT-SWAP": 1786131215492,
@@ -66,7 +58,7 @@
     "LAB-USDT-SWAP": 1794573374886,
     "WLFI-USDT-SWAP": 1796088690518,
     "OL-USDT-SWAP": 1796517904068,
-    "APR-USDT-SWAP": 1793279186335,
+    "APR-USDT-SWAP": 1797770590066,
     "AEON-USDT-SWAP": 1797239529761,
     "WAL-USDT-SWAP": 1786800457962,
     "MERL-USDT-SWAP": 1796535171668,
