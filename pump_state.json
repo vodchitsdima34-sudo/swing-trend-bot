@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "AT-USDT-SWAP": {
-      "instId": "AT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.04684,
-      "activeStop": 0.04568442951719425,
-      "extreme": 0.04684,
-      "entryTs": 1797876900000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -201,7 +192,7 @@
     "PROS-USDT-SWAP": 1794997365150,
     "PIPPIN-USDT-SWAP": 1795030002115,
     "SSV-USDT-SWAP": 1795827545575,
-    "AT-USDT-SWAP": 1795827546509,
+    "AT-USDT-SWAP": 1797908456856,
     "COAI-USDT-SWAP": 1796041041528,
     "VANA-USDT-SWAP": 1796216232475,
     "ALGO-USDT-SWAP": 1796461179435,
