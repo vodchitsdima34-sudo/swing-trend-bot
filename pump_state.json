@@ -4,8 +4,8 @@
       "instId": "ANTHROPIC-USDT-SWAP",
       "direction": "long",
       "entryPrice": 148.19,
-      "activeStop": 146.0990299543382,
-      "extreme": 148.19,
+      "activeStop": 150.99531751803195,
+      "extreme": 153.23,
       "entryTs": 1798037100000
     }
   },
