@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "GPS-USDT-SWAP": {
-      "instId": "GPS-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.007161,
-      "activeStop": 0.007141472875300709,
-      "extreme": 0.007025,
-      "entryTs": 1797986700000
-    },
-    "DNA-USDT-SWAP": {
-      "instId": "DNA-USDT-SWAP",
+    "ANTHROPIC-USDT-SWAP": {
+      "instId": "ANTHROPIC-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.142,
-      "activeStop": 0.13845362302475714,
-      "extreme": 0.142,
-      "entryTs": 1798009200000
+      "entryPrice": 148.19,
+      "activeStop": 146.0990299543382,
+      "extreme": 148.19,
+      "entryTs": 1798037100000
     }
   },
   "cooldown_until": {
@@ -60,7 +52,7 @@
     "LUNA-USDT-SWAP": 1797803306463,
     "ICX-USDT-SWAP": 1788897607576,
     "SPACE-USDT-SWAP": 1787152092873,
-    "GPS-USDT-SWAP": 1791990338931,
+    "GPS-USDT-SWAP": 1798045372726,
     "ENSO-USDT-SWAP": 1795344665010,
     "EDEN-USDT-SWAP": 1787744416758,
     "LAB-USDT-SWAP": 1794573374886,
@@ -193,7 +185,7 @@
     "TRUTH-USDT-SWAP": 1793734451849,
     "BTW-USDT-SWAP": 1796435832707,
     "AXIS-USDT-SWAP": 1792823773393,
-    "DNA-USDT-SWAP": 1792876529939,
+    "DNA-USDT-SWAP": 1798045373513,
     "ORDER-USDT-SWAP": 1792855200529,
     "BLEND-USDT-SWAP": 1792998510684,
     "AI-USDT-SWAP": 1792955423254,
