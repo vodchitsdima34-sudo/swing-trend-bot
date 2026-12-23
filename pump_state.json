@@ -4,9 +4,17 @@
       "instId": "GPS-USDT-SWAP",
       "direction": "short",
       "entryPrice": 0.007161,
-      "activeStop": 0.007362466527127753,
-      "extreme": 0.007161,
+      "activeStop": 0.007141472875300709,
+      "extreme": 0.007025,
       "entryTs": 1797986700000
+    },
+    "DNA-USDT-SWAP": {
+      "instId": "DNA-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.142,
+      "activeStop": 0.13845362302475714,
+      "extreme": 0.142,
+      "entryTs": 1798009200000
     }
   },
   "cooldown_until": {
