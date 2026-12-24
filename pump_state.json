@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "BABY-USDT-SWAP": {
-      "instId": "BABY-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.00527,
-      "activeStop": 0.005051530246289498,
-      "extreme": 0.00527,
-      "entryTs": 1798122600000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -212,6 +203,7 @@
     "DATA-USDT-SWAP": 1797190899534,
     "SOXS-USDT-SWAP": 1797555916013,
     "RIVER-USDT-SWAP": 1797676052671,
-    "ANTHROPIC-USDT-SWAP": 1798080769195
+    "ANTHROPIC-USDT-SWAP": 1798080769195,
+    "BABY-USDT-SWAP": 1798151298486
   }
 }
