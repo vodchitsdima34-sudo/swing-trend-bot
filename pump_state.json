@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "ANTHROPIC-USDT-SWAP": {
-      "instId": "ANTHROPIC-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 148.19,
-      "activeStop": 150.99531751803195,
-      "extreme": 153.23,
-      "entryTs": 1798037100000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -211,6 +202,7 @@
     "SAPIEN-USDT-SWAP": 1796970951074,
     "DATA-USDT-SWAP": 1797190899534,
     "SOXS-USDT-SWAP": 1797555916013,
-    "RIVER-USDT-SWAP": 1797676052671
+    "RIVER-USDT-SWAP": 1797676052671,
+    "ANTHROPIC-USDT-SWAP": 1798080769195
   }
 }
