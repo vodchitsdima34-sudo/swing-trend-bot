@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "BABY-USDT-SWAP": {
+      "instId": "BABY-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.00527,
+      "activeStop": 0.005051530246289498,
+      "extreme": 0.00527,
+      "entryTs": 1798122600000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
