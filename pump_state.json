@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "KGEN-USDT-SWAP": {
-      "instId": "KGEN-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.06344,
-      "activeStop": 0.062343173570245325,
-      "extreme": 0.06344,
-      "entryTs": 1798208100000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -23,7 +14,7 @@
     "PIEVERSE-USDT-SWAP": 1796700146761,
     "RESOLV-USDT-SWAP": 1797770589155,
     "ZKP-USDT-SWAP": 1788165723806,
-    "KGEN-USDT-SWAP": 1787234641878,
+    "KGEN-USDT-SWAP": 1798236624193,
     "SPCX-USDT-SWAP": 1786131215492,
     "SLX-USDT-SWAP": 1795618646281,
     "MMT-USDT-SWAP": 1795132261800,
