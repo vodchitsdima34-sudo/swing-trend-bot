@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "RLS-USDT-SWAP": {
+      "instId": "RLS-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.0012015,
+      "activeStop": 0.0011573193477984356,
+      "extreme": 0.0012015,
+      "entryTs": 1798305300000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
