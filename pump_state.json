@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "BIGTIME-USDT-SWAP": {
-      "instId": "BIGTIME-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.004533,
-      "activeStop": 0.004450163513175988,
-      "extreme": 0.004533,
-      "entryTs": 1798331400000
-    },
-    "DOS-USDT-SWAP": {
-      "instId": "DOS-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.05877,
-      "activeStop": 0.05791371258161248,
-      "extreme": 0.05877,
-      "entryTs": 1798331400000
+    "RLS-USDT-SWAP": {
+      "instId": "RLS-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.0011229,
+      "activeStop": 0.001165466169330144,
+      "extreme": 0.0011229,
+      "entryTs": 1798353000000
     }
   },
   "cooldown_until": {
@@ -54,7 +46,7 @@
     "GRVT-USDT-SWAP": 1787440845648,
     "YB-USDT-SWAP": 1786376621415,
     "ROBO-USDT-SWAP": 1788897608422,
-    "DOS-USDT-SWAP": 1793255797753,
+    "DOS-USDT-SWAP": 1798361549643,
     "RVN-USDT-SWAP": 1786728770287,
     "ACU-USDT-SWAP": 1787744415343,
     "LUNA-USDT-SWAP": 1797803306463,
@@ -222,6 +214,7 @@
     "RIVER-USDT-SWAP": 1797676052671,
     "ANTHROPIC-USDT-SWAP": 1798080769195,
     "BABY-USDT-SWAP": 1798151298486,
-    "ME-USDT-SWAP": 1798293430976
+    "ME-USDT-SWAP": 1798293430976,
+    "BIGTIME-USDT-SWAP": 1798361548758
   }
 }
