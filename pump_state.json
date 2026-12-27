@@ -1,12 +1,12 @@
 {
   "open_positions": {
-    "INIT-USDT-SWAP": {
-      "instId": "INIT-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.19164,
-      "activeStop": 0.20516425002139063,
-      "extreme": 0.19164,
-      "entryTs": 1798379100000
+    "ZIL-USDT-SWAP": {
+      "instId": "ZIL-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.0010842,
+      "activeStop": 0.001063115791871447,
+      "extreme": 0.0010842,
+      "entryTs": 1798396200000
     }
   },
   "cooldown_until": {
@@ -147,7 +147,7 @@
     "IOST-USDT-SWAP": 1789560668805,
     "PONS-USDT-SWAP": 1791461975205,
     "CASHCAT-USDT-SWAP": 1796651696755,
-    "INIT-USDT-SWAP": 1794286288151,
+    "INIT-USDT-SWAP": 1798404966458,
     "KAT-USDT-SWAP": 1789115133860,
     "BLUR-USDT-SWAP": 1796041040658,
     "FLOCK-USDT-SWAP": 1789248091122,
