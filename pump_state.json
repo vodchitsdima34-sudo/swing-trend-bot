@@ -1,12 +1,12 @@
 {
   "open_positions": {
-    "RLS-USDT-SWAP": {
-      "instId": "RLS-USDT-SWAP",
+    "INIT-USDT-SWAP": {
+      "instId": "INIT-USDT-SWAP",
       "direction": "short",
-      "entryPrice": 0.0011229,
-      "activeStop": 0.001165466169330144,
-      "extreme": 0.0011229,
-      "entryTs": 1798353000000
+      "entryPrice": 0.19164,
+      "activeStop": 0.20516425002139063,
+      "extreme": 0.19164,
+      "entryTs": 1798379100000
     }
   },
   "cooldown_until": {
@@ -129,7 +129,7 @@
     "WIF-USDT-SWAP": 1787639011053,
     "STX-USDT-SWAP": 1787653372793,
     "GMT-USDT-SWAP": 1787658684136,
-    "RLS-USDT-SWAP": 1798326316647,
+    "RLS-USDT-SWAP": 1798388096137,
     "S-USDT-SWAP": 1791928094962,
     "BAND-USDT-SWAP": 1788044834442,
     "ANIME-USDT-SWAP": 1788165723003,
