@@ -1,16 +1,16 @@
 {
   "open_positions": {
-    "ZIL-USDT-SWAP": {
-      "instId": "ZIL-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.0010842,
-      "activeStop": 0.001063115791871447,
-      "extreme": 0.0010842,
-      "entryTs": 1798396200000
+    "AKE-USDT-SWAP": {
+      "instId": "AKE-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.0003457,
+      "activeStop": 0.0003546714569354255,
+      "extreme": 0.0003457,
+      "entryTs": 1798410600000
     }
   },
   "cooldown_until": {
-    "ZIL-USDT-SWAP": 1794970653685,
+    "ZIL-USDT-SWAP": 1798418842859,
     "SOXL-USDT-SWAP": 1785376050821,
     "OFC-USDT-SWAP": 1795304326438,
     "STABLE-USDT-SWAP": 1787282127717,
