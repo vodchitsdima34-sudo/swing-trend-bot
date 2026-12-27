@@ -1,5 +1,22 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "BIGTIME-USDT-SWAP": {
+      "instId": "BIGTIME-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.004533,
+      "activeStop": 0.004450163513175988,
+      "extreme": 0.004533,
+      "entryTs": 1798331400000
+    },
+    "DOS-USDT-SWAP": {
+      "instId": "DOS-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.05877,
+      "activeStop": 0.05791371258161248,
+      "extreme": 0.05877,
+      "entryTs": 1798331400000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1794970653685,
     "SOXL-USDT-SWAP": 1785376050821,
