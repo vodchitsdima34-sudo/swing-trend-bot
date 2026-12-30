@@ -1,12 +1,20 @@
 {
   "open_positions": {
-    "TRUST-USDT-SWAP": {
-      "instId": "TRUST-USDT-SWAP",
-      "direction": "short",
-      "entryPrice": 0.06839,
-      "activeStop": 0.07176398279744564,
-      "extreme": 0.06839,
-      "entryTs": 1798589700000
+    "KGEN-USDT-SWAP": {
+      "instId": "KGEN-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.07098,
+      "activeStop": 0.06878179598821804,
+      "extreme": 0.07098,
+      "entryTs": 1798614000000
+    },
+    "ACT-USDT-SWAP": {
+      "instId": "ACT-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.007256,
+      "activeStop": 0.0071369943287363825,
+      "extreme": 0.007256,
+      "entryTs": 1798614000000
     }
   },
   "cooldown_until": {
@@ -207,7 +215,7 @@
     "ALGO-USDT-SWAP": 1796461179435,
     "JCT-USDT-SWAP": 1796494593885,
     "ZETA-USDT-SWAP": 1796651695912,
-    "TRUST-USDT-SWAP": 1798551715301,
+    "TRUST-USDT-SWAP": 1798622384731,
     "SAPIEN-USDT-SWAP": 1796970951074,
     "DATA-USDT-SWAP": 1797190899534,
     "SOXS-USDT-SWAP": 1797555916013,
