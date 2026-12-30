@@ -1,20 +1,12 @@
 {
   "open_positions": {
-    "KGEN-USDT-SWAP": {
-      "instId": "KGEN-USDT-SWAP",
+    "POPCAT-USDT-SWAP": {
+      "instId": "POPCAT-USDT-SWAP",
       "direction": "long",
-      "entryPrice": 0.07098,
-      "activeStop": 0.06878179598821804,
-      "extreme": 0.07098,
-      "entryTs": 1798614000000
-    },
-    "ACT-USDT-SWAP": {
-      "instId": "ACT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.007256,
-      "activeStop": 0.0071369943287363825,
-      "extreme": 0.007256,
-      "entryTs": 1798614000000
+      "entryPrice": 0.02538,
+      "activeStop": 0.024919533960716753,
+      "extreme": 0.02538,
+      "entryTs": 1798642800000
     }
   },
   "cooldown_until": {
@@ -31,7 +23,7 @@
     "PIEVERSE-USDT-SWAP": 1796700146761,
     "RESOLV-USDT-SWAP": 1797770589155,
     "ZKP-USDT-SWAP": 1788165723806,
-    "KGEN-USDT-SWAP": 1798236624193,
+    "KGEN-USDT-SWAP": 1798651566659,
     "SPCX-USDT-SWAP": 1786131215492,
     "SLX-USDT-SWAP": 1795618646281,
     "MMT-USDT-SWAP": 1795132261800,
@@ -42,7 +34,7 @@
     "BEAT-USDT-SWAP": 1794682471018,
     "CAP-USDT-SWAP": 1793179632058,
     "MAGIC-USDT-SWAP": 1786216294326,
-    "ACT-USDT-SWAP": 1796567937539,
+    "ACT-USDT-SWAP": 1798651569802,
     "LIGHT-USDT-SWAP": 1787958411209,
     "PARTI-USDT-SWAP": 1793318142769,
     "SHELL-USDT-SWAP": 1794619995560,
