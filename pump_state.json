@@ -1,14 +1,5 @@
 {
-  "open_positions": {
-    "POPCAT-USDT-SWAP": {
-      "instId": "POPCAT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.02538,
-      "activeStop": 0.024919533960716753,
-      "extreme": 0.02538,
-      "entryTs": 1798642800000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1798418842859,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -111,7 +102,7 @@
     "CRO-USDT-SWAP": 1787385261653,
     "NOT-USDT-SWAP": 1787385262513,
     "SOL-USDT-SWAP": 1787385263386,
-    "POPCAT-USDT-SWAP": 1787661132912,
+    "POPCAT-USDT-SWAP": 1798673721922,
     "ZRO-USDT-SWAP": 1794711776339,
     "FARTCOIN-USDT-SWAP": 1792369539299,
     "PUMP-USDT-SWAP": 1792008059093,
