@@ -1,5 +1,14 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "TRUST-USDT-SWAP": {
+      "instId": "TRUST-USDT-SWAP",
+      "direction": "short",
+      "entryPrice": 0.06839,
+      "activeStop": 0.07176398279744564,
+      "extreme": 0.06839,
+      "entryTs": 1798589700000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1798418842859,
     "SOXL-USDT-SWAP": 1785376050821,
