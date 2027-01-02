@@ -1,5 +1,22 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "AVNT-USDT-SWAP": {
+      "instId": "AVNT-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.0589,
+      "activeStop": 0.05584426672298098,
+      "extreme": 0.0589,
+      "entryTs": 1798872300000
+    },
+    "JELLYJELLY-USDT-SWAP": {
+      "instId": "JELLYJELLY-USDT-SWAP",
+      "direction": "long",
+      "entryPrice": 0.03974,
+      "activeStop": 0.03838489826366415,
+      "extreme": 0.03974,
+      "entryTs": 1798872300000
+    }
+  },
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1798418842859,
     "SOXL-USDT-SWAP": 1785376050821,
