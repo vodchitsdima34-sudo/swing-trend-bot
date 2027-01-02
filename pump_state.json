@@ -1,22 +1,5 @@
 {
-  "open_positions": {
-    "AVNT-USDT-SWAP": {
-      "instId": "AVNT-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.0589,
-      "activeStop": 0.05584426672298098,
-      "extreme": 0.0589,
-      "entryTs": 1798872300000
-    },
-    "JELLYJELLY-USDT-SWAP": {
-      "instId": "JELLYJELLY-USDT-SWAP",
-      "direction": "long",
-      "entryPrice": 0.03974,
-      "activeStop": 0.03838489826366415,
-      "extreme": 0.03974,
-      "entryTs": 1798872300000
-    }
-  },
+  "open_positions": {},
   "cooldown_until": {
     "ZIL-USDT-SWAP": 1798418842859,
     "SOXL-USDT-SWAP": 1785376050821,
@@ -113,7 +96,7 @@
     "SAND-USDT-SWAP": 1790956835038,
     "CORE-USDT-SWAP": 1787376355747,
     "O-USDT-SWAP": 1795908133860,
-    "AVNT-USDT-SWAP": 1790422088954,
+    "AVNT-USDT-SWAP": 1798907856992,
     "MOVE-USDT-SWAP": 1787381358543,
     "POL-USDT-SWAP": 1787385259124,
     "CRO-USDT-SWAP": 1787385261653,
@@ -224,6 +207,7 @@
     "BABY-USDT-SWAP": 1798151298486,
     "ME-USDT-SWAP": 1798293430976,
     "BIGTIME-USDT-SWAP": 1798361548758,
-    "PROVE-USDT-SWAP": 1798715493017
+    "PROVE-USDT-SWAP": 1798715493017,
+    "JELLYJELLY-USDT-SWAP": 1798907857847
   }
 }
